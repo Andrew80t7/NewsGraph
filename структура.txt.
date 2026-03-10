@@ -1,0 +1,141 @@
+.
+├── Dockerfile
+├── KAG
+│   ├── kag.faiss
+│   ├── kag_build_index.py
+│   ├── kag_build_index_fallback.py
+│   ├── kag_embs.npy
+│   ├── kag_meta.json
+│   ├── kag_query.py
+│   ├── kag_units
+│   │   ├── 0019ac2e8e08f6aa9d1a8b854e12883d42260056.json
+│   │   ├── 025a20323510b27a5f663b90155c303e62fa9865.json
+│   │   ├── 03b9e014f130925cc3295bd0752f2802886dd1be.json
+│   │   ├── 065054a129c197632c43d0283709f33f8df1e6b9.json
+│   │   ├── 070b1867353211e6b42ebe9ebcffec6fcbdb599e.json
+│   │   ├── 074e42f1592f156db6f3126ee66c7b84101d1ac4.json
+│   │   ├── 089a761cdde867b66376d2a85a7cd6c132d1af1a.json
+│   │   ├── 0bee1be5d0d30a469220f2dbbeb51a733e308ed4.json
+│   │   ├── 2057932e0c35b8e873c3195a9603e632b9808e1f.json
+│   │   ├── 2492e66c2789c2ccff653fd74ccc5a092c1cd192.json
+│   │   ├── 258fbf33c6dbe766cf13eb88458493d32f1a89dd.json
+│   │   ├── 261abce824d44751e082e5beeb643af801813eac.json
+│   │   ├── 298a4dc08e20f8a0ac4d65f4f0d4772db546c0a8.json
+│   │   ├── 2a848317f15cc9b0e2aa3c3f28f4a3143c7efe72.json
+│   │   ├── 2ee95d703aeb75a0eb9ea46e706bf82dae29f67f.json
+│   │   ├── 2f40f85f74102a3533187b60b03b4d93e628eea8.json
+│   │   ├── 3013a26b634ecfd3a6a5d4c23396d3facfd82cbd.json
+│   │   ├── 353122fd01927720a0e832faf8939b7df7c6b3ac.json
+│   │   ├── 43919df02c58560d9a6416e7ac4a2223c1f1d615.json
+│   │   ├── 4594ab564f691b4493dfaefec835d8ac9c8fda3d.json
+│   │   ├── 4edc4dcf86bbf9eb7dde7c441dcf24a495d3bf5f.json
+│   │   ├── 4fff4415c3a51f9eb3e14970e9e969a303631e70.json
+│   │   ├── 566d731aeb5290d02e34f75bbd292fa20ab2b70a.json
+│   │   ├── 59a3a78fd01ce7f6677bb70e8e85f4a06941d629.json
+│   │   ├── 5a3eb2d6b9e108f42d2b46a89a171cf5f180a69f.json
+│   │   ├── 5aa679aed7de06c75e59b19f6850b7c70439a70d.json
+│   │   ├── 5cb532f4e23f673d0fef037709db19856b6d73f7.json
+│   │   ├── 60a59bbe4c7208d37d0b17f49cb305a89bb77267.json
+│   │   ├── 61a21f30984f400ed61dcc6a9e1c340229463123.json
+│   │   ├── 6463257f3eb3feb18615e4dfe512916b2d7ab843.json
+│   │   ├── 664954e25d242457023a516a6e54c58e716daaca.json
+│   │   ├── 6a44d2b03df6b37821b2eb6d87cdcb24092e4323.json
+│   │   ├── 6d7ddae996e4d78fc8b7461d4b132c7d38e88112.json
+│   │   ├── 6e52c9e55e688d1015bf2a783f010c0daaa526e4.json
+│   │   ├── 77bc08deffd8a9f41909adb1b6d6c675d2f7cd8f.json
+│   │   ├── 81e353272c34a93aee6d2af6339a73045445d4e3.json
+│   │   ├── 83b66dd3cfb10d583a4d729603cbf523e9a22227.json
+│   │   ├── 8721f75943313d686b42e9a632b1e22678fc2f29.json
+│   │   ├── 875c7230cd920e420837a97a865e62efce9245df.json
+│   │   ├── 88b6d531e122b14efefa87d987f14757e87fa20d.json
+│   │   ├── 8c706bd2d0ea43caaef7d64f08a4027503e002c8.json
+│   │   ├── 8d1643db61b27ea4326f80f3fd8099948ca225ce.json
+│   │   ├── 8f79cfcec6e3d04d3a069c04a9bacda5857f48c6.json
+│   │   ├── 90c9f475b61de172656f5c2f2f1adb680cb58d65.json
+│   │   ├── 97860ccfd29f3ba160dbc6bcf95a368cec47b26f.json
+│   │   ├── 98b465d6c09e04bd79d9bdf26761ea300a3ad7ac.json
+│   │   ├── 9abf64b75b6b1594c06f38e1d1cbd60b1e7b9ca7.json
+│   │   ├── 9bed6f0db6137dc18c1d1ecc571f0369a38a88d8.json
+│   │   ├── 9c96d122021f2e75fe5881a27f30b5630671448f.json
+│   │   ├── 9efde600cdc0f4ffd091eb1f0d293a9756e3237c.json
+│   │   ├── a102ea025bb7cd43d76244f5af98e667af1e3c1e.json
+│   │   ├── a131c7794ed636231ca7126e0e3f3dec33f7250b.json
+│   │   ├── a4b8956bc76f0ce151b6b83d4108c793054cfb2c.json
+│   │   ├── a5eb225c5896d7214355317eb4e91d690cdbc89e.json
+│   │   ├── a90b2cbe1d86563285c19e970433caf09aa2361e.json
+│   │   ├── ae1b7a09d7002c058e9531e9f60bbebc2d9ae639.json
+│   │   ├── ae214030ef451263540b1e5e31b3b16d0f1fed34.json
+│   │   ├── ae67f1d2974154374049695756f6f9d6653a5634.json
+│   │   ├── af12b4457e253c5388b9b466147e1f8caa9c797a.json
+│   │   ├── b03d97bc5e6ef53d542666ffcd2b1741a8fbfb5b.json
+│   │   ├── b1169628f9baa51557135f1b7171bac917c8c088.json
+│   │   ├── b7f3a6736e8067db4cd6d2ff63970b5875c8d8ca.json
+│   │   ├── b9a81ad1502385b1877a16d42781b54d908df2dc.json
+│   │   ├── ba51efc068d191d05c93387bf48ac3b50629cf36.json
+│   │   ├── ba9b094782f33c596df93e75bce696d9124e7d63.json
+│   │   ├── ba9f63ec2083ae05bf215546e6df4d893aa6c954.json
+│   │   ├── bb569a23abf89563909ea6f0122d4b7b1b309f11.json
+│   │   ├── bbdc72860d8751c81adf7eab0bcb44ff25464c0a.json
+│   │   ├── bc26a006e63b78218e74e5c262069ac1b79db742.json
+│   │   ├── bc5d5f75bbb0668daac5b41ba15690e2f77eba82.json
+│   │   ├── c95a72a8b0f039aff39a229a8b4b314f1583bed8.json
+│   │   ├── cd188fd73474816b9b31334c2fb938934032f05d.json
+│   │   ├── d1269d44fe9ca3590d0fa0a3c8bb8137ca44514c.json
+│   │   ├── d1422c429b7d486ce482b1d3f05018b61b1ae4dc.json
+│   │   ├── d17f6a346232429557dc3fa9c2070d7ef6d1c1c4.json
+│   │   ├── d4d64ebd5f1a433d64008e348bfdc5bf4553d38a.json
+│   │   ├── d5292f95fbe7d58b381e1ad47870d186f9084a70.json
+│   │   ├── d554db062a2d46d356a1d68142999d5307db73b7.json
+│   │   ├── d5e194e0ad3f5de425e18e629b4fc8b9904890a4.json
+│   │   ├── dd71ee339815d8eb4943b05a34d8588a15560f7f.json
+│   │   ├── e13614078bc2e8183ffb2dd02b5910e2f937971a.json
+│   │   ├── e1de8cf25d457eea44b0d70b46b7652233a49c24.json
+│   │   ├── e2d44f8a699679cf4e17392e535d801e27de2390.json
+│   │   ├── e304e9944f4e0b3d03b653554965784292c06fd8.json
+│   │   ├── e3167c87bf65392f60ad94c2a64a8d3da182b7e9.json
+│   │   ├── e33a51160a1fb20ca4a3d84d19b6b6806a4e070f.json
+│   │   ├── e5fe6661dfe5fdc9c0583504c6b51cfa3a91204d.json
+│   │   ├── e9a3d2b7dfa61029011f78e66cac8b7ab1799a45.json
+│   │   ├── eac82d07e89dfea9efb21fd3c8d6a06e75a7c16b.json
+│   │   ├── ebf11a2014edf5bd28e0c798b52e0e17e3fd791f.json
+│   │   ├── ec57e8bae8cde179eded5e580428b193bad8fc71.json
+│   │   ├── ecf82d625fadfcbda9b0fdf81b7c78e00415d851.json
+│   │   ├── ee826eed01d89cdc54f2a8ad36aa4b3272ecacc7.json
+│   │   ├── efcf379970041752468cd526ec0761f76c8fac7f.json
+│   │   ├── f59cc628b6ac9e4f1e8271453c4a3fb8989930f5.json
+│   │   ├── f846da66c050f8e9a61ac73d209f898fca6f0d8f.json
+│   │   ├── fb7c88624f791e1167fef526ea17728b1406fa13.json
+│   │   ├── fd3c29806bb45c6dca90510a71ae21b88e5af2ba.json
+│   │   ├── ff215b1e087fb16c06589a1f82e04a331d4c2c01.json
+│   │   └── ff3c03bdb92533f7c8525bcbfaba83fee3977f0e.json
+│   └── poc_prepare_kag.py
+├── docker-compose.yml
+├── docker_build.log
+├── news-graph
+│   ├── core
+│   │   ├── __init__.py
+│   │   ├── build_graph.py
+│   │   ├── channels.txt
+│   │   ├── data
+│   │   │   ├── embs.npy
+│   │   │   ├── faiss.index
+│   │   │   ├── graph.gpickle
+│   │   │   ├── graph_plotly.html
+│   │   │   ├── graph_static_simple.png
+│   │   │   ├── messages.json
+│   │   │   └── meta.pkl
+│   │   ├── embeddings_index.py
+│   │   ├── tg_crawler.py
+│   │   └── visual.py
+│   └── requirements.txt
+├── news_api
+│   ├── news_out
+│   │   ├── articles_bitcoin_202510300858_p1.jsonl
+│   │   └── sources.json
+│   ├── newsapi_ingest.py
+│   ├── schema.sql
+│   └── test.py
+├── requirements.txt
+└── структура.txt.
+
+8 directories, 131 files

@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  news-kag:
+    build: .
+    image: news-kag:latest
+    container_name: news-kag
+    tty: true
+    stdin_open: true
+    environment:
+      - SBERT_MODEL=all-MiniLM-L6-v2
+      - KAG_UNITS_DIR=/app/kag_units
+    volumes:
+      - ./:/app:rw
+      - ~/.cache/huggingface:/root/.cache/huggingface:rw
+    # extra_hosts:
+    #   - "host.docker.internal:host-gateway"

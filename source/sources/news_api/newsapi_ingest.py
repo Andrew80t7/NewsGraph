@@ -9,7 +9,7 @@ if USE_DB:
     from psycopg2.extras import execute_values
 
 BASE = "https://newsapi.org/v2"
-HEADERS = {"Authorization": ''}
+HEADERS = {"Authorization": '91f60bb3a1d642f8b9b31e2292733292'}
 OUT_DIR = os.environ.get("OUT_DIR", "news_out")
 os.makedirs(OUT_DIR, exist_ok=True)
 
